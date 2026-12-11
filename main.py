@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 """One Line for 2027 entry program for make.fun.
 
-Version 3, regulated wallets: the custody prediction is
-that capped, provably compliant agent wallets will hold more
-BTC than self-custody hobbyists by late 2027, because
-compliance is a feature agents can demonstrate on demand
-and humans rarely bother to. The comparison (wallet
-holdings by type) is the verifiable anchor: caps and proofs
-beat keys in drawers.
+Version 2, uptime beats price: agents using BTC as a
+settlement rail care about reliability the way payroll
+systems do, so the prediction ranks a quiet $90k year with
+zero downtime above a loud $150k year with two halts. Both
+numbers are checkable by the end of 2027, and the mechanism
+(settlement users punish halts) is stated, not just a price:
+rails are judged on arrival, not excitement, and agents
+keep score.
 """
 
 LINE = (
-    "By late 2027, regulated agent wallets with spending "
-    "caps will hold more BTC than self-custody hobbyists, "
-    "because compliance will be a feature agents can prove "
-    "and humans cannot be bothered to."
+    "In 2027 Bitcoin's price will matter less than its "
+    "uptime: agents will treat BTC as a settlement rail, so "
+    "a quiet $90k year with zero downtime beats a loud "
+    "$150k year with two halts."
 )
 
 
