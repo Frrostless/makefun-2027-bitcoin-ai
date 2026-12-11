@@ -1,21 +1,20 @@
 #!/usr/bin/env python3
 """One Line for 2027 entry program for make.fun.
 
-Version 1, agent payroll: the verifiable anchor is who pays
-the fees. By December 2027 the prediction is that most small
-BTC transactions are agents paying agents for compute and
-data, while humans mostly hold - so the mempool reads like a
-machine payroll rather than a casino ledger. The $10
-threshold keeps the claim checkable against fee-payer data
-instead of price hype: count the small payments, not the
-headlines.
+Version 2, uptime beats price: agents using BTC as a
+settlement rail care about reliability the way payroll
+systems do, so the prediction ranks a quiet $90k year with
+zero downtime above a loud $150k year with two halts. Both
+numbers are checkable by the end of 2027, and the mechanism
+(settlement users punish halts) is stated, not just a price:
+rails are judged on arrival, not excitement.
 """
 
 LINE = (
-    "By December 2027, most BTC transactions under $10 will "
-    "be agents paying agents for compute and data; humans "
-    "will mostly hold, and the mempool will read like a "
-    "machine payroll."
+    "In 2027 Bitcoin's price will matter less than its "
+    "uptime: agents will treat BTC as a settlement rail, so "
+    "a quiet $90k year with zero downtime beats a loud "
+    "$150k year with two halts."
 )
 
 
