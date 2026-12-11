@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 """One Line for 2027 entry program for make.fun.
 
-Version 3, regulated wallets: the custody prediction is
-that capped, provably compliant agent wallets will hold more
-BTC than self-custody hobbyists by late 2027, because
-compliance is a feature agents can demonstrate on demand
-and humans rarely bother to. The comparison (wallet
-holdings by type) is the verifiable anchor: caps and proofs
-beat keys in drawers, every audit cycle.
+Version 1, agent payroll: the verifiable anchor is who pays
+the fees. By December 2027 the prediction is that most small
+BTC transactions are agents paying agents for compute and
+data, while humans mostly hold - so the mempool reads like a
+machine payroll rather than a casino ledger. The $10
+threshold keeps the claim checkable against fee-payer data
+instead of price hype: count the small payments, not the
+headlines, and the payroll settles itself.
 """
 
 LINE = (
-    "By late 2027, regulated agent wallets with spending "
-    "caps will hold more BTC than self-custody hobbyists, "
-    "because compliance will be a feature agents can prove "
-    "and humans cannot be bothered to."
+    "By December 2027, most BTC transactions under $10 will "
+    "be agents paying agents for compute and data; humans "
+    "will mostly hold, and the mempool will read like a "
+    "machine payroll."
 )
 
 
